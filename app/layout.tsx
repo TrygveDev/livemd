@@ -91,7 +91,11 @@ export default function RootLayout({
 	return (
 		<html lang="en">
 			<body>
-				<PlausibleProvider domain="livemd.trygve.dev">
+			<PlausibleProvider
+					domain="livemd.trygve.dev"
+					customDomain="https://plausible.renow.no"
+					selfHosted
+				>
 					{children}
 					<Toaster closeButton richColors />
 				</PlausibleProvider>
